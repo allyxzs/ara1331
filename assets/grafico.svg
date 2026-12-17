@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="536" viewBox="0 0 960 536">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+<rect width="960" height="536" rx="18" fill="#07130e"/>
+<text x="36" y="46" font-family="Georgia,serif" font-size="27" fill="#f2ead8">ARA 1331 · Literature Guide — reading trail</text>
+<text x="36" y="74" font-family="sans-serif" font-size="15" fill="#9db8a6">Estimated minutes per stop · 35 min/day · 252 days · 2550 pages</text>
+<circle cx="52" cy="118" r="15" fill="none" stroke="#e3b959" stroke-width="2"/><text x="52" y="123" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e3b959">1</text>
+<line x1="52" y1="133" x2="52" y2="167" stroke="#2f6b4a" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="84" y="116" font-family="Georgia,serif" font-size="17" fill="#f2ead8">The Odyssey</text>
+<text x="84" y="136" font-family="sans-serif" font-size="13" fill="#9db8a6">Homer · 750 BC · 541 pages</text>
+<rect x="330" y="104" width="408" height="20" rx="10" fill="url(#g)"/>
+<text x="750" y="119" font-family="sans-serif" font-size="14" fill="#f2ead8">2056 min · days 1–59</text>
+<circle cx="52" cy="182" r="15" fill="none" stroke="#e3b959" stroke-width="2"/><text x="52" y="187" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e3b959">2</text>
+<line x1="52" y1="197" x2="52" y2="231" stroke="#2f6b4a" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="84" y="180" font-family="Georgia,serif" font-size="17" fill="#f2ead8">Grande Sertão: Veredas</text>
+<text x="84" y="200" font-family="sans-serif" font-size="13" fill="#9db8a6">João Guimarães Rosa · 1956 · 624 pages</text>
+<rect x="330" y="168" width="470" height="20" rx="10" fill="url(#g)"/>
+<text x="812" y="183" font-family="sans-serif" font-size="14" fill="#f2ead8">2371 min · days 60–127</text>
+<circle cx="52" cy="246" r="15" fill="none" stroke="#e3b959" stroke-width="2"/><text x="52" y="251" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e3b959">3</text>
+<line x1="52" y1="261" x2="52" y2="295" stroke="#2f6b4a" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="84" y="244" font-family="Georgia,serif" font-size="17" fill="#f2ead8">Frankenstein</text>
+<text x="84" y="264" font-family="sans-serif" font-size="13" fill="#9db8a6">Mary Shelley · 1818 · 280 pages</text>
+<rect x="330" y="232" width="167" height="20" rx="10" fill="url(#g)"/>
+<text x="509" y="247" font-family="sans-serif" font-size="14" fill="#f2ead8">840 min · days 128–151</text>
+<circle cx="52" cy="310" r="15" fill="none" stroke="#e3b959" stroke-width="2"/><text x="52" y="315" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e3b959">4</text>
+<line x1="52" y1="325" x2="52" y2="359" stroke="#2f6b4a" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="84" y="308" font-family="Georgia,serif" font-size="17" fill="#f2ead8">Pride and Prejudice</text>
+<text x="84" y="328" font-family="sans-serif" font-size="13" fill="#9db8a6">Jane Austen · 1813 · 432 pages</text>
+<rect x="330" y="296" width="257" height="20" rx="10" fill="url(#g)"/>
+<text x="599" y="311" font-family="sans-serif" font-size="14" fill="#f2ead8">1296 min · days 152–189</text>
+<circle cx="52" cy="374" r="15" fill="none" stroke="#e3b959" stroke-width="2"/><text x="52" y="379" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e3b959">5</text>
+<line x1="52" y1="389" x2="52" y2="423" stroke="#2f6b4a" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="84" y="372" font-family="Georgia,serif" font-size="17" fill="#f2ead8">Dom Casmurro</text>
+<text x="84" y="392" font-family="sans-serif" font-size="13" fill="#9db8a6">Machado de Assis · 1899 · 256 pages</text>
+<rect x="330" y="360" width="152" height="20" rx="10" fill="url(#g)"/>
+<text x="494" y="375" font-family="sans-serif" font-size="14" fill="#f2ead8">768 min · days 190–211</text>
+<circle cx="52" cy="438" r="15" fill="none" stroke="#e3b959" stroke-width="2"/><text x="52" y="443" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#e3b959">6</text>
+<text x="84" y="436" font-family="Georgia,serif" font-size="17" fill="#f2ead8">One Hundred Years of Solitude</text>
+<text x="84" y="456" font-family="sans-serif" font-size="13" fill="#9db8a6">Gabriel García Márquez · 1967 · 417 pages</text>
+<rect x="330" y="424" width="281" height="20" rx="10" fill="url(#g)"/>
+<text x="623" y="439" font-family="sans-serif" font-size="14" fill="#f2ead8">1418 min · days 212–252</text>
+<text x="36" y="514" font-family="sans-serif" font-size="13" fill="#6f8a79">Deterministic demo · reference date 2026-12-17 · local and private, no network</text>
+</svg>

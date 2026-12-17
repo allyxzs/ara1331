@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2418"/><stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2ead8"/><stop offset="1" stop-color="#e3d5b3"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="none" stroke="#e3b959" stroke-width="3"/>
+  <!-- open book -->
+  <path d="M128 78 C104 60 70 56 44 64 L44 196 C70 188 104 192 128 208 C152 192 186 188 212 196 L212 64 C186 56 152 60 128 78 Z" fill="url(#page)"/>
+  <path d="M128 78 L128 208" stroke="#b39b5e" stroke-width="4"/>
+  <!-- winding reading trail across the pages -->
+  <path d="M62 168 C92 140 84 118 112 104 C140 90 150 116 176 100 C190 92 196 82 198 74"
+        fill="none" stroke="#14532d" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+  <circle cx="62" cy="168" r="10" fill="#34d399" stroke="#0c2418" stroke-width="3"/>
+  <circle cx="112" cy="104" r="10" fill="#e3b959" stroke="#0c2418" stroke-width="3"/>
+  <circle cx="198" cy="74" r="10" fill="#34d399" stroke="#0c2418" stroke-width="3"/>
+  <text x="128" y="238" text-anchor="middle" font-family="Georgia,serif" font-size="21" letter-spacing="4" fill="#f2ead8">1331</text>
+</svg>
